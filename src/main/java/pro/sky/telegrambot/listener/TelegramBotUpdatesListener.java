@@ -80,7 +80,7 @@ public class TelegramBotUpdatesListener implements UpdatesListener {
                         telegramBot.execute(message);
                     }
                     continue;
-                }
+                }`
 
                 SendMessage message = new SendMessage(chatId,
                         "Я тебя не понимаю. Используй формат:\n" +
